@@ -1,0 +1,24 @@
+URL: http://www.baidu.com
+log:
+    file_name: test.log
+    backup: 5
+    console_level: WARNING
+    file_level: DEBUG
+    pattern: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+#    """
+#    初始化方法
+#    :param logger_name: 日志文件的默认名称
+#    """
+#    # 创建日志实例
+#    self.logger = logging.getLogger(logger_name)
+#  # 设置根日志级别，NOESET是最低级别
+#    logging.root.setLevel(logging.NOTSET)
+#  # 生成的日志文件名称
+#    self.log_file_name = 'test.log'
+#  # 日志备份数
+#    self.backup_count = 5
+#  # 日志输出级别
+#    self.console_output_level = 'WARNING'
+#    self.file_output_level = 'DEBUG'
+#  # 输出日志格式
+#    self.formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
